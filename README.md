@@ -15,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/SecretSenator/JVM-DSA-Arena/tree/master/0002-add-two-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/SecretSenator/JVM-DSA-Arena/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
