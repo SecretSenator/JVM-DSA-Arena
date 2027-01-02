@@ -27,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/SecretSenator/JVM-DSA-Arena/tree/master/0278-first-bad-version) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/SecretSenator/JVM-DSA-Arena/tree/master/1796-second-largest-digit-in-a-string) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/SecretSenator/JVM-DSA-Arena/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
